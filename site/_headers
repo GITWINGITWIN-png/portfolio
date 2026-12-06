@@ -1,0 +1,13 @@
+# Cloudflare Pages reads this file and adds these HTTP headers to responses.
+# https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  # The page loads nothing from other sites, so the policy can be strict.
+  Content-Security-Policy: default-src 'self'; style-src 'self'; img-src 'self'; script-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/cv/*
+  # Rebuilt CVs keep the same file name, so ask browsers to check for a new copy each time.
+  Cache-Control: public, max-age=0, must-revalidate

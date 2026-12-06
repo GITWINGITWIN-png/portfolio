@@ -1,0 +1,29 @@
+# PROGRESS: portfolio site
+
+Goal: a public portfolio page to link from the CV, GitHub profile and applications, hosted free on Cloudflare Pages.
+
+## Decisions (owner, 2026-12-06)
+
+- Deploy via GitHub + Cloudflare Pages Git integration: push to `main` deploys.
+- Contact on the page: email + GitHub only. No phone number (public pages get harvested); it stays in the CV PDFs sent directly.
+- CV downloadable from the site, **without** the phone number and without a photo. Built by `scripts/build_cv.sh`
+  from `job-search/internship-2570/profile/cv-swe-data.md` (no second CV copy to keep in sync).
+- English only.
+- Content rule: every claim comes from the public profile README or the CV (which traces to `profile/evidence.md`).
+- Commits without the Claude co-author line, the same as the other public repos (owner, 2026-11-25).
+
+## Milestones
+
+- [x] 1. Static page: header, 10 projects in three groups, experience and education, skills, contact; light and dark mode; checked at 1280px and 390px
+- [x] 2. Web CV build script with phone-number guard (checks the Markdown and the PDF text); PDF is one page
+- [x] 3. Cloudflare `_headers`: strict CSP (page loads nothing external), nosniff, no-cache for the CV
+- [ ] 4. Create the GitHub repo and push (needs owner OK: it is public)
+- [ ] 5. Owner connects the repo in the Cloudflare dashboard (Workers & Pages → Create → Pages → Connect to Git; output dir `site`)
+- [ ] 6. Check the live URL: page, CV download, headers
+- [ ] 7. Add the site link to the CV, the GitHub profile README and the GitHub profile "website" field
+
+## Later ideas (not started)
+
+- Custom domain instead of `*.pages.dev`
+- Screenshots or a short demo GIF per project
+- Add WER/DER numbers for meeting minutes once measured (the CV holds no accuracy claim until then)

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kawinphop Junjuae: Computer Engineering Portfolio</title>
+  <meta name="description" content="Third-year computer engineering student at Kasetsart University. Backend, data and ML projects, each tested on real data. Looking for an internship, 1 April to 28 May 2027.">
+  <meta property="og:title" content="Kawinphop Junjuae: Computer Engineering Portfolio">
+  <meta property="og:description" content="Backend, data and ML projects, each tested on real data. Looking for an internship, 1 April to 28 May 2027.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Every claim on this page comes from the public profile README or the CV
+       (job-search/internship-2570/profile/cv-swe-data.md). Change a fact there first, then here. -->
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Kawinphop Junjuae</h1>
+      <p class="lead">Third-year computer engineering student and teaching assistant at Kasetsart University, Bangkok.
+        I build backend, data and ML projects and make sure they work, with tests, CI and checks on real data.</p>
+      <p class="badge">Looking for an internship: <strong>1 April – 28 May 2027</strong>
+        <span class="muted">(8 weeks, can extend up to 3 months with faculty approval)</span></p>
+      <nav class="links" aria-label="Contact">
+        <a class="button primary" href="cv/Kawinphop-Junjuae-CV.pdf">Download CV (PDF)</a>
+        <a class="button" href="https://github.com/GITWINGITWIN-png">GitHub</a>
+        <a class="button" href="mailto:kawinphop.jun@gmail.com">kawinphop.jun@gmail.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+
+      <h3 class="group">Software and AI</h3>
+      <div class="grid">
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/scheduling-assistant">Scheduling assistant</a></h4>
+          <p>A personal secretary that runs on your own computer: it plans the week in Google Calendar,
+            groups mail by sender and keeps track of projects.</p>
+          <ul class="tags"><li>FastAPI</li><li>React</li><li>SQLite</li><li>Discord</li><li>LLM agent with tools</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/meeting-minutes">Thai meeting minutes</a></h4>
+          <p>Thai meeting recordings to written minutes. Speech recognition and speaker diarization run on a
+            laptop GPU, then an LLM writes the draft.</p>
+          <p class="result">Fixed 40-minute recordings collapsing into one chunk, then tested on a real
+            40-minute meeting: a timestamped transcript and minutes grouped by topic.</p>
+          <ul class="tags"><li>Python</li><li>PyTorch</li><li>Transformers</li><li>pyannote</li><li>pytest</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/NUgraph">Novel graph and semantic search</a></h4>
+          <p>About 25,000 novels in a graph database, searchable by description, with a FastAPI backend and an
+            interactive graph view in the browser.</p>
+          <ul class="tags"><li>Neo4j</li><li>Qdrant</li><li>sentence-transformers</li><li>FastAPI</li><li>Cytoscape.js</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/realsmow/Software-Engineering-Project">Equipment-lending web app</a></h4>
+          <p>Software Engineering course project with a team of 14: borrowing, returns with inspection,
+            appeals and extensions for university equipment.</p>
+          <p class="result">My role: systems analyst. Gathered requirements from four user roles and designed the
+            four core workflows in BPMN; helped build the loan and return features and set up CI.</p>
+          <ul class="tags"><li>TypeScript</li><li>NestJS</li><li>React</li><li>SQL</li><li>Docker</li></ul>
+        </article>
+      </div>
+
+      <h3 class="group">Data</h3>
+      <div class="grid">
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/ElderCare-DW">ElderCare data warehouse</a></h4>
+          <p>Data Mining course, team of three: ETL, a warehouse and dashboards on US healthcare open data (CMS).</p>
+          <p class="result">Integrated three sources (CMS files, CMS API, Census API), expanded the ETL from
+            4 to 32 periods and answered eight business questions over 2019–2026.</p>
+          <ul class="tags"><li>Python</li><li>ETL</li><li>Data warehouse</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/investment-research">Investment research</a></h4>
+          <p>Tests investment ideas before trusting them, with paper trading only. A weekly LLM plan is checked
+            against rules by code.</p>
+          <p class="result">Built a backtesting harness that guards against overfitting (walk-forward, purged
+            cross-validation) and confirmed it rejects deliberately fake signals.</p>
+          <ul class="tags"><li>Python</li><li>Backtesting</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/Xhazerie/polymarket-detecting-wash-trading">Wash-trading detection on Polymarket</a></h4>
+          <p>Team project that analyses on-chain prediction-market trades as a network to find wash trading.</p>
+          <ul class="tags"><li>Network analysis</li><li>Team project</li></ul>
+        </article>
+      </div>
+
+      <h3 class="group">Signal processing and systems</h3>
+      <div class="grid">
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/TwoSea">Sea level and climate indices</a></h4>
+          <p>Solo project: replicated a published wavelet-coherence study on 72 years of Thai tide-gauge data,
+            with Monte Carlo significance tests.</p>
+          <p class="result">Found that one station tracks four climate indices, that combining indices added no
+            value, and that two archives of the same gauge disagree after 2005.</p>
+          <ul class="tags"><li>Python</li><li>pytest</li><li>LaTeX</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/psd-estimation">Power spectral density notebook</a></h4>
+          <p>The periodogram, Bartlett and Welch estimators derived from first principles, with each proof
+            checked in code. Written in Thai.</p>
+          <ul class="tags"><li>Python</li><li>NumPy</li><li>SciPy</li></ul>
+        </article>
+
+        <article class="card">
+          <h4><a href="https://github.com/GITWINGITWIN-png/openmp-matmul-study">Parallel matrix multiplication</a></h4>
+          <p>Operating Systems course: how well does matrix multiplication scale with threads on a 16-core CPU?
+            Analysed with Amdahl's law and the Karp–Flatt metric.</p>
+          <p class="result">At n=100 the naive loop ran 11× slower on 32 threads than on one (overhead, memory
+            contention); loop reordering and blocking helped.</p>
+          <ul class="tags"><li>C</li><li>OpenMP</li><li>Python</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience and education</h2>
+      <div class="row">
+        <div>
+          <h3>Teaching Assistant</h3>
+          <p class="muted">Transform Techniques in Signal Processing, Kasetsart University</p>
+        </div>
+        <p class="date">Nov 2026 – present</p>
+      </div>
+      <div class="row">
+        <div>
+          <h3>B.Eng. Computer Engineering</h3>
+          <p class="muted">Kasetsart University, Bangkok. Courses include Software Engineering, Data Mining,
+            Data Analytics, Operating Systems, Data Communications and Networks, Computer Systems.</p>
+        </div>
+        <p class="date">Expected 2028</p>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>Python, TypeScript/JavaScript, SQL, C/C++</dd>
+        <dt>Frameworks</dt><dd>NestJS, React, FastAPI</dd>
+        <dt>Tools</dt><dd>Git, GitHub Actions, Docker, Linux, pytest, Playwright, LaTeX</dd>
+        <dt>ML and data</dt><dd>PyTorch, Hugging Face Transformers, pandas, RapidMiner</dd>
+        <dt>Spoken</dt><dd>Thai (native), English (working level in reading, listening and writing)</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer class="wrap footer">
+    <p>Contact: <a href="mailto:kawinphop.jun@gmail.com">kawinphop.jun@gmail.com</a> ·
+      <a href="https://github.com/GITWINGITWIN-png">github.com/GITWINGITWIN-png</a></p>
+  </footer>
+</body>
+</html>

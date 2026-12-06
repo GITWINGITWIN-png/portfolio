@@ -1,0 +1,127 @@
+/* One set of colour variables; dark mode only swaps the values, so no rule is written twice.
+   The accent is the CV's heading green (#0a5a48), so the CV and the site read as one set. */
+:root {
+  --bg: #fbfbf9;
+  --surface: #ffffff;
+  --text: #1a1a1a;
+  --muted: #5b6360;
+  --border: #e2e5e3;
+  --accent: #0a5a48;
+  --accent-soft: #e3f0ec;
+  --on-accent: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111514;
+    --surface: #181d1c;
+    --text: #e8ecea;
+    --muted: #9aa5a1;
+    --border: #2a3230;
+    --accent: #5cc4a6;        /* lighter green: the CV green is too dark to read on a dark background */
+    --accent-soft: #1d2f2a;
+    --on-accent: #0b1513;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  /* System fonts: nothing to download, and no visitor data sent to a font host. */
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+.muted { color: var(--muted); }
+
+/* ---------- Header ---------- */
+.hero { border-bottom: 1px solid var(--border); padding: 64px 0 40px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+.lead { font-size: 1.15rem; max-width: 46em; margin: 0 0 16px; }
+
+.badge {
+  display: inline-block;
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  padding: 8px 14px;
+  border-radius: 4px;
+  margin: 0 0 24px;
+}
+
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+.button {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+.button:hover { border-color: var(--accent); }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+/* ---------- Sections ---------- */
+section { padding: 40px 0 8px; }
+h2 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+  margin: 0 0 20px;
+}
+h3.group { font-size: 1.05rem; margin: 28px 0 12px; }
+
+/* auto-fill: two columns on wide screens, one on phones, with no media query. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.card h4 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0 0 10px; }
+.card .result { color: var(--muted); font-size: 0.95rem; }
+
+.tags { list-style: none; padding: 0; margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tags li {
+  font-size: 0.8rem;
+  background: var(--accent-soft);
+  color: var(--text);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+/* Experience rows: title on the left, date on the right, the way the CV prints them. */
+.row { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.row h3 { margin: 0; font-size: 1.05rem; }
+.row p { margin: 2px 0 0; }
+.date { color: var(--muted); white-space: nowrap; }
+@media (max-width: 560px) { .row { flex-direction: column; gap: 0; } }
+
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 0; }
+.skills dt { font-weight: 600; }
+.skills dd { margin: 0; }
+@media (max-width: 560px) { .skills { grid-template-columns: 1fr; } .skills dd { margin-bottom: 8px; } }
+
+/* The border sits on the inner <p>, not on .wrap, so it lines up with the section rules instead of
+   running into the 20px side padding. */
+.footer { margin-top: 40px; padding-bottom: 40px; color: var(--muted); }
+.footer p { border-top: 1px solid var(--border); padding-top: 20px; margin: 0; }
