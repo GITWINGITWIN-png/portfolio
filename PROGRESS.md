@@ -18,8 +18,11 @@ Goal: a public portfolio page to link from the CV, GitHub profile and applicatio
 - [x] 2. Web CV build script with phone-number guard (checks the Markdown and the PDF text); PDF is one page
 - [x] 3. Cloudflare `_headers`: strict CSP (page loads nothing external), nosniff, no-cache for the CV
 - [x] 4. GitHub repo created and pushed (public, 2026-12-06): https://github.com/GITWINGITWIN-png/portfolio
-- [ ] 5. Owner connects the repo in the Cloudflare dashboard (Workers & Pages → Create → Pages → Connect to Git; output dir `site`)
-- [ ] 6. Check the live URL: page, CV download, headers
+- [x] 5. Owner connected the repo on Cloudflare as a Worker with static assets: https://portfolio-kawinphop.kawinphop-jun.workers.dev/ (2026-12-06)
+- [x] 6. Live check (2026-12-06): page 200, CV 200 as PDF with no-cache, CSP/nosniff/referrer headers present, `_headers` and README not served
+- [x] 6b. Redesign (owner: "too plain", 2026-12-06). Sources: Anthropic's frontend-design skill, the artifacts design guide, examples (Brittany Chiang, Colorlib student list: anav.dev, asmaa.dev).
+  Idea: a signal-analysis readout. Real STFT spectrogram across the top, one drawing per project (scripts/make_art.py),
+  key figure per project from the CV, nav + closing contact band, Red Hat fonts self-hosted. Checked at 1440, 1280, 720, 390 px, light and dark; no sideways scroll.
 - [ ] 7. Add the site link to the CV, the GitHub profile README and the GitHub profile "website" field
 
 ## Later ideas (not started)

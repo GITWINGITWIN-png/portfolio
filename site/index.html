@@ -3,164 +3,226 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kawinphop Junjuae: Computer Engineering Portfolio</title>
-  <meta name="description" content="Third-year computer engineering student at Kasetsart University. Backend, data and ML projects, each tested on real data. Looking for an internship, 1 April to 28 May 2027.">
-  <meta property="og:title" content="Kawinphop Junjuae: Computer Engineering Portfolio">
-  <meta property="og:description" content="Backend, data and ML projects, each tested on real data. Looking for an internship, 1 April to 28 May 2027.">
+  <title>Kawinphop Junjuae</title>
+  <meta name="description" content="Computer engineering student at Kasetsart University. Backend, data, ML and signal-processing projects, each tested on real data. Looking for an internship, 1 April to 28 May 2027.">
+  <meta property="og:title" content="Kawinphop Junjuae">
+  <meta property="og:description" content="Backend, data, ML and signal-processing projects, each tested on real data. Looking for an internship, 1 April to 28 May 2027.">
   <meta property="og:type" content="website">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/redhat-display.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Every claim on this page comes from the public profile README or the CV
-       (job-search/internship-2570/profile/cv-swe-data.md). Change a fact there first, then here. -->
+       (job-search/internship-2570/profile/cv-swe-data.md). Change a fact there first, then here.
+       Pictures are drawn by scripts/make_art.py. -->
 
   <header class="hero">
-    <div class="wrap">
-      <h1>Kawinphop Junjuae</h1>
-      <p class="lead">Third-year computer engineering student and teaching assistant at Kasetsart University, Bangkok.
-        I build backend, data and ML projects and make sure they work, with tests, CI and checks on real data.</p>
-      <p class="badge">Looking for an internship: <strong>1 April – 28 May 2027</strong>
-        <span class="muted">(8 weeks, can extend up to 3 months with faculty approval)</span></p>
-      <nav class="links" aria-label="Contact">
-        <a class="button primary" href="cv/Kawinphop-Junjuae-CV.pdf">Download CV (PDF)</a>
-        <a class="button" href="https://github.com/GITWINGITWIN-png">GitHub</a>
-        <a class="button" href="mailto:kawinphop.jun@gmail.com">kawinphop.jun@gmail.com</a>
-      </nav>
+    <nav class="nav" aria-label="Sections">
+      <a class="home" href="#top">Kawinphop Junjuae</a>
+      <span class="navlinks">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a class="pill" href="cv/Kawinphop-Junjuae-CV.pdf">CV</a>
+      </span>
+    </nav>
+
+    <figure class="spectro" id="top">
+      <img src="art/spectrogram.png" width="747" height="129"
+           alt="Spectrogram: two frequency sweeps cross in an X over a steady 1 kHz tone that switches on at 1.5 seconds.">
+      <figcaption>Two crossing chirps and a 1 kHz tone, as a short-time Fourier transform (256-point Hann window, 75% overlap).
+        The thin vertical line at 1.5 s is the tone switching on: a sudden start spreads across every frequency.</figcaption>
+    </figure>
+
+    <div class="intro">
+      <div>
+        <h1>Kawinphop Junjuae</h1>
+        <p class="lead">Third-year computer engineering student and teaching assistant at Kasetsart University, Bangkok.
+          I build backend, data and ML projects and make sure they work, with tests, CI and checks on real data.</p>
+      </div>
+      <aside class="avail" aria-label="Internship availability">
+        <p class="avail-k">Open to an internship</p>
+        <p class="avail-v">1 April – 28 May 2027</p>
+        <p class="avail-n">8 weeks, can extend up to 3 months with faculty approval</p>
+        <p class="actions">
+          <a class="btn primary" href="cv/Kawinphop-Junjuae-CV.pdf">Download CV</a>
+          <a class="btn" href="mailto:kawinphop.jun@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/GITWINGITWIN-png">GitHub</a>
+        </p>
+      </aside>
     </div>
   </header>
 
-  <main class="wrap">
-
-    <section id="projects" aria-labelledby="projects-h">
-      <h2 id="projects-h">Projects</h2>
+  <main>
+    <section class="band" id="projects" aria-labelledby="projects-h">
+      <div class="head">
+        <h2 id="projects-h">Projects</h2>
+        <p class="note">Ten projects, grouped by the kind of work. Each drawing sketches the project's idea; it is an illustration, not a plotted result.</p>
+      </div>
 
       <h3 class="group">Software and AI</h3>
-      <div class="grid">
-        <article class="card">
+
+      <article class="proj">
+        <img class="art" src="art/scheduling.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/scheduling-assistant">Scheduling assistant</a></h4>
-          <p>A personal secretary that runs on your own computer: it plans the week in Google Calendar,
-            groups mail by sender and keeps track of projects.</p>
-          <ul class="tags"><li>FastAPI</li><li>React</li><li>SQLite</li><li>Discord</li><li>LLM agent with tools</li></ul>
-        </article>
+          <p class="kind">Personal project, 2026</p>
+          <p>A personal secretary that runs on your own computer: it plans the week in Google Calendar, groups mail by sender and keeps track of projects.</p>
+          <p class="stack">FastAPI, React, SQLite, Discord, LLM agent with tools</p>
+        </div>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/meeting.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/meeting-minutes">Thai meeting minutes</a></h4>
-          <p>Thai meeting recordings to written minutes. Speech recognition and speaker diarization run on a
-            laptop GPU, then an LLM writes the draft.</p>
-          <p class="result">Fixed 40-minute recordings collapsing into one chunk, then tested on a real
-            40-minute meeting: a timestamped transcript and minutes grouped by topic.</p>
-          <ul class="tags"><li>Python</li><li>PyTorch</li><li>Transformers</li><li>pyannote</li><li>pytest</li></ul>
-        </article>
+          <p class="kind">Personal project, 2026</p>
+          <p>Thai meeting recordings to written minutes. Speech recognition and speaker diarization run on a laptop GPU, then an LLM writes the draft.</p>
+          <p class="res">Fixed 40-minute recordings collapsing into one chunk, then tested on a real meeting: a timestamped transcript and minutes grouped by topic.</p>
+          <p class="stack">Python, PyTorch, Transformers, pyannote, pytest</p>
+        </div>
+        <p class="fig-n"><b>40 min</b> real meeting, end to end</p>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/nugraph.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/NUgraph">Novel graph and semantic search</a></h4>
-          <p>About 25,000 novels in a graph database, searchable by description, with a FastAPI backend and an
-            interactive graph view in the browser.</p>
-          <ul class="tags"><li>Neo4j</li><li>Qdrant</li><li>sentence-transformers</li><li>FastAPI</li><li>Cytoscape.js</li></ul>
-        </article>
+          <p>Translated web novels in a graph database, searchable by description, with a FastAPI backend and an interactive graph view in the browser.</p>
+          <p class="stack">Neo4j, Qdrant, sentence-transformers, FastAPI, Cytoscape.js</p>
+        </div>
+        <p class="fig-n"><b>~25,000</b> novels in the graph</p>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/bpmn.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/realsmow/Software-Engineering-Project">Equipment-lending web app</a></h4>
-          <p>Software Engineering course project with a team of 14: borrowing, returns with inspection,
-            appeals and extensions for university equipment.</p>
-          <p class="result">My role: systems analyst. Gathered requirements from four user roles and designed the
-            four core workflows in BPMN; helped build the loan and return features and set up CI.</p>
-          <ul class="tags"><li>TypeScript</li><li>NestJS</li><li>React</li><li>SQL</li><li>Docker</li></ul>
-        </article>
-      </div>
+          <p class="kind">Software Engineering course, 2026</p>
+          <p>Borrowing, returns with inspection, appeals and extensions for university equipment.</p>
+          <p class="res">My role: systems analyst. Gathered requirements from four user roles and designed the four core workflows in BPMN; helped build the loan and return features and set up CI.</p>
+          <p class="stack">TypeScript, NestJS, React, SQL, Docker</p>
+        </div>
+        <p class="fig-n"><b>14</b> people on the team</p>
+      </article>
 
       <h3 class="group">Data</h3>
-      <div class="grid">
-        <article class="card">
+
+      <article class="proj">
+        <img class="art" src="art/eldercare.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/ElderCare-DW">ElderCare data warehouse</a></h4>
-          <p>Data Mining course, team of three: ETL, a warehouse and dashboards on US healthcare open data (CMS).</p>
-          <p class="result">Integrated three sources (CMS files, CMS API, Census API), expanded the ETL from
-            4 to 32 periods and answered eight business questions over 2019–2026.</p>
-          <ul class="tags"><li>Python</li><li>ETL</li><li>Data warehouse</li></ul>
-        </article>
+          <p class="kind">Data Mining course, team of three, 2026</p>
+          <p>ETL, a warehouse and dashboards on US healthcare open data (CMS).</p>
+          <p class="res">Integrated three sources (CMS files, CMS API, Census API) and answered eight business questions over 2019–2026.</p>
+          <p class="stack">Python, ETL, data warehouse, dashboards</p>
+        </div>
+        <p class="fig-n"><b>4 → 32</b> periods in the ETL</p>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/investment.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/investment-research">Investment research</a></h4>
-          <p>Tests investment ideas before trusting them, with paper trading only. A weekly LLM plan is checked
-            against rules by code.</p>
-          <p class="result">Built a backtesting harness that guards against overfitting (walk-forward, purged
-            cross-validation) and confirmed it rejects deliberately fake signals.</p>
-          <ul class="tags"><li>Python</li><li>Backtesting</li></ul>
-        </article>
+          <p class="kind">Personal project, 2026, paper trading only</p>
+          <p>Tests investment ideas before trusting them. A weekly LLM plan is checked against rules by code.</p>
+          <p class="res">Built a backtesting harness that guards against overfitting (walk-forward, purged cross-validation) and confirmed it rejects deliberately fake signals.</p>
+          <p class="stack">Python, backtesting</p>
+        </div>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/polymarket.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/Xhazerie/polymarket-detecting-wash-trading">Wash-trading detection on Polymarket</a></h4>
-          <p>Team project that analyses on-chain prediction-market trades as a network to find wash trading.</p>
-          <ul class="tags"><li>Network analysis</li><li>Team project</li></ul>
-        </article>
-      </div>
+          <p class="kind">Team project</p>
+          <p>Analyses on-chain prediction-market trades as a network to find accounts trading with themselves.</p>
+          <p class="stack">Network analysis</p>
+        </div>
+      </article>
 
       <h3 class="group">Signal processing and systems</h3>
-      <div class="grid">
-        <article class="card">
+
+      <article class="proj">
+        <img class="art" src="art/twosea.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/TwoSea">Sea level and climate indices</a></h4>
-          <p>Solo project: replicated a published wavelet-coherence study on 72 years of Thai tide-gauge data,
-            with Monte Carlo significance tests.</p>
-          <p class="result">Found that one station tracks four climate indices, that combining indices added no
-            value, and that two archives of the same gauge disagree after 2005.</p>
-          <ul class="tags"><li>Python</li><li>pytest</li><li>LaTeX</li></ul>
-        </article>
+          <p class="kind">DSP course project, solo, 2026</p>
+          <p>Replicated a published wavelet-coherence study on Thai tide-gauge data, with Monte Carlo significance tests.</p>
+          <p class="res">Found that one station tracks four climate indices, that combining indices added no value, and that two archives of the same gauge disagree after 2005.</p>
+          <p class="stack">Python, pytest, LaTeX</p>
+        </div>
+        <p class="fig-n"><b>72 years</b> of tide-gauge data</p>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/psd.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/psd-estimation">Power spectral density notebook</a></h4>
-          <p>The periodogram, Bartlett and Welch estimators derived from first principles, with each proof
-            checked in code. Written in Thai.</p>
-          <ul class="tags"><li>Python</li><li>NumPy</li><li>SciPy</li></ul>
-        </article>
+          <p class="kind">2026, written in Thai</p>
+          <p>The periodogram, Bartlett and Welch estimators derived from first principles, with each proof checked in code.</p>
+          <p class="stack">Python, NumPy, SciPy</p>
+        </div>
+        <p class="fig-n"><b>3</b> estimators derived and checked</p>
+      </article>
 
-        <article class="card">
+      <article class="proj">
+        <img class="art" src="art/openmp.svg" alt="" width="320" height="200">
+        <div class="body">
           <h4><a href="https://github.com/GITWINGITWIN-png/openmp-matmul-study">Parallel matrix multiplication</a></h4>
-          <p>Operating Systems course: how well does matrix multiplication scale with threads on a 16-core CPU?
-            Analysed with Amdahl's law and the Karp–Flatt metric.</p>
-          <p class="result">At n=100 the naive loop ran 11× slower on 32 threads than on one (overhead, memory
-            contention); loop reordering and blocking helped.</p>
-          <ul class="tags"><li>C</li><li>OpenMP</li><li>Python</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" aria-labelledby="exp-h">
-      <h2 id="exp-h">Experience and education</h2>
-      <div class="row">
-        <div>
-          <h3>Teaching Assistant</h3>
-          <p class="muted">Transform Techniques in Signal Processing, Kasetsart University</p>
+          <p class="kind">Operating Systems course, 2026</p>
+          <p>How well does matrix multiplication scale with threads on a 16-core CPU? Analysed with Amdahl's law and the Karp–Flatt metric.</p>
+          <p class="res">At n=100 the naive loop ran slower on 32 threads than on one (overhead, memory contention); loop reordering and blocking helped.</p>
+          <p class="stack">C, OpenMP, Python</p>
         </div>
-        <p class="date">Nov 2026 – present</p>
-      </div>
-      <div class="row">
-        <div>
-          <h3>B.Eng. Computer Engineering</h3>
-          <p class="muted">Kasetsart University, Bangkok. Courses include Software Engineering, Data Mining,
-            Data Analytics, Operating Systems, Data Communications and Networks, Computer Systems.</p>
+        <p class="fig-n"><b>11×</b> slower at n=100 on 32 threads</p>
+      </article>
+    </section>
+
+    <section class="band two" id="experience" aria-labelledby="exp-h">
+      <div>
+        <h2 id="exp-h">Experience and education</h2>
+        <div class="row">
+          <div>
+            <h3>Teaching Assistant</h3>
+            <p>Transform Techniques in Signal Processing, Kasetsart University</p>
+          </div>
+          <p class="date">Nov 2026 – now</p>
         </div>
-        <p class="date">Expected 2028</p>
+        <div class="row">
+          <div>
+            <h3>B.Eng. Computer Engineering</h3>
+            <p>Kasetsart University, Bangkok. Courses include Software Engineering, Data Mining, Data Analytics,
+              Operating Systems, Data Communications and Networks, Computer Systems.</p>
+          </div>
+          <p class="date">Expected 2028</p>
+        </div>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt><dd>Python, TypeScript/JavaScript, SQL, C/C++</dd>
+          <dt>Frameworks</dt><dd>NestJS, React, FastAPI</dd>
+          <dt>Tools</dt><dd>Git, GitHub Actions, Docker, Linux, pytest, Playwright, LaTeX</dd>
+          <dt>ML and data</dt><dd>PyTorch, Hugging Face Transformers, pandas, RapidMiner</dd>
+          <dt>Spoken</dt><dd>Thai (native), English (working level in reading, listening and writing)</dd>
+        </dl>
       </div>
     </section>
-
-    <section id="skills" aria-labelledby="skills-h">
-      <h2 id="skills-h">Skills</h2>
-      <dl class="skills">
-        <dt>Languages</dt><dd>Python, TypeScript/JavaScript, SQL, C/C++</dd>
-        <dt>Frameworks</dt><dd>NestJS, React, FastAPI</dd>
-        <dt>Tools</dt><dd>Git, GitHub Actions, Docker, Linux, pytest, Playwright, LaTeX</dd>
-        <dt>ML and data</dt><dd>PyTorch, Hugging Face Transformers, pandas, RapidMiner</dd>
-        <dt>Spoken</dt><dd>Thai (native), English (working level in reading, listening and writing)</dd>
-      </dl>
-    </section>
-
   </main>
 
-  <footer class="wrap footer">
-    <p>Contact: <a href="mailto:kawinphop.jun@gmail.com">kawinphop.jun@gmail.com</a> ·
-      <a href="https://github.com/GITWINGITWIN-png">github.com/GITWINGITWIN-png</a></p>
+  <footer class="cta" id="contact">
+    <div>
+      <h2>Hiring an intern for April–May 2027?</h2>
+      <p>I can start on 1 April and stay up to three months with faculty approval. Email is the fastest way to reach me.</p>
+    </div>
+    <p class="actions">
+      <a class="btn primary" href="mailto:kawinphop.jun@gmail.com">kawinphop.jun@gmail.com</a>
+      <a class="btn" href="cv/Kawinphop-Junjuae-CV.pdf">Download CV</a>
+      <a class="btn" href="https://github.com/GITWINGITWIN-png">GitHub</a>
+    </p>
   </footer>
 </body>
 </html>
