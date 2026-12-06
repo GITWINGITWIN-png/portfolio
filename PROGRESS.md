@@ -17,7 +17,7 @@ Goal: a public portfolio page to link from the CV, GitHub profile and applicatio
 - [x] 1. Static page: header, 10 projects in three groups, experience and education, skills, contact; light and dark mode; checked at 1280px and 390px
 - [x] 2. Web CV build script with phone-number guard (checks the Markdown and the PDF text); PDF is one page
 - [x] 3. Cloudflare `_headers`: strict CSP (page loads nothing external), nosniff, no-cache for the CV
-- [ ] 4. Create the GitHub repo and push (needs owner OK: it is public)
+- [x] 4. GitHub repo created and pushed (public, 2026-12-06): https://github.com/GITWINGITWIN-png/portfolio
 - [ ] 5. Owner connects the repo in the Cloudflare dashboard (Workers & Pages → Create → Pages → Connect to Git; output dir `site`)
 - [ ] 6. Check the live URL: page, CV download, headers
 - [ ] 7. Add the site link to the CV, the GitHub profile README and the GitHub profile "website" field
