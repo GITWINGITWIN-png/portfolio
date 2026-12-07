@@ -24,6 +24,7 @@ Goal: a public portfolio page to link from the CV, GitHub profile and applicatio
   Idea: a signal-analysis readout. Real STFT spectrogram across the top, one drawing per project (scripts/make_art.py),
   key figure per project from the CV, nav + closing contact band, Red Hat fonts self-hosted. Checked at 1440, 1280, 720, 390 px, light and dark; no sideways scroll.
 - [x] 7a. Site linked from the GitHub profile README (2026-12-07)
+- [x] 7d. Polymarket card filled in from the CV (owner's part, stack, 2.8M key figure); web CV rebuilt (2026-12-07)
 - [ ] 7b. Owner: put the URL in the GitHub profile "website" field (Edit profile)
 - [ ] 7c. CV link: **on hold** (owner, 2026-12-07). The full workers.dev URL wraps the contact line and pushes the
   no-photo CVs to 2 pages; a "Portfolio" link text fits but was not chosen. Revisit after a short custom domain.
