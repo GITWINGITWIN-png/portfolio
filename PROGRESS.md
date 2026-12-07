@@ -23,10 +23,13 @@ Goal: a public portfolio page to link from the CV, GitHub profile and applicatio
 - [x] 6b. Redesign (owner: "too plain", 2026-12-06). Sources: Anthropic's frontend-design skill, the artifacts design guide, examples (Brittany Chiang, Colorlib student list: anav.dev, asmaa.dev).
   Idea: a signal-analysis readout. Real STFT spectrogram across the top, one drawing per project (scripts/make_art.py),
   key figure per project from the CV, nav + closing contact band, Red Hat fonts self-hosted. Checked at 1440, 1280, 720, 390 px, light and dark; no sideways scroll.
-- [ ] 7. Add the site link to the CV, the GitHub profile README and the GitHub profile "website" field
+- [x] 7a. Site linked from the GitHub profile README (2026-12-07)
+- [ ] 7b. Owner: put the URL in the GitHub profile "website" field (Edit profile)
+- [ ] 7c. CV link: **on hold** (owner, 2026-12-07). The full workers.dev URL wraps the contact line and pushes the
+  no-photo CVs to 2 pages; a "Portfolio" link text fits but was not chosen. Revisit after a short custom domain.
 
 ## Later ideas (not started)
 
-- Custom domain instead of `*.pages.dev`
+- Custom domain instead of `*.workers.dev` (unblocks 7c)
 - Screenshots or a short demo GIF per project
 - Add WER/DER numbers for meeting minutes once measured (the CV holds no accuracy claim until then)
